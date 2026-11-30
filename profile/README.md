@@ -29,7 +29,7 @@ O **VTI OS SYSTEM** unifica esses cinco domínios em uma **arquitetura de malha 
 | **2. Plano de Controle, QA Forense, Segurança & Operações Git** | **🛡️ DevGuard OS** | `v1.12.0` | Governança contínua de repositórios, Scanner Forense de PR/Branch, SBOM `CycloneDX 1.5` `Ed25519`, Budget Ledger `P6`, Supply-Chain Security, Orquestração Híbrida (`GitLab` + `GitHub` + `TimeTagger` + `Core OS` + `Bastion OS`) e Gatekeeper de Release. | Server `:59236` / `:59237`<br/>Desktop `:59238` / `:59239`<br/>Tauri v2 + Docker Swarm |
 | **3. Plano de Governança Executiva, Portfólios & Relatórios de TI** | **📊 Project OS** | `v4.9.8` | Gestão executiva (`Portfólio -> Subprojeto -> Projeto`), Sincronização Incremental em 2 Níveis com DevGuard/CoreOS/MemoryOS e geração automatizada de Relatórios Mensais/Semestrais de TI (`.docx`/`.pdf`). | Desktop & API `:59338`<br/>Tauri v2 + WebView2<br/>SQLite `projectos.db` |
 | **4. Plano de Execução Diária, Comunicação Unificada & Timesheet IA** | **⚡ Core OS** | `v2.6.1` | Cockpit executivo *Keyboard-First* com E-mail Superhuman (Shadow DOM), Calendário 24h, Drawers Nativos WebView2 (WhatsApp/Slack/Notion) e Timesheet Inteligente correlacionado por IA. | Frontend `:31338`<br/>Backend + WS `:31337`<br/>Tauri v2 + WebView2 |
-| **5. Plano de Ciber-Resiliência Fail-Bounded, Cofre Imutável Pull-Only & Governance Hub** | **🏰 Bastion OS** | `v1.8.3` | Plataforma autônoma de defesa ativa (*Safety Kernel* $I_1$–$I_8$, 13 controles $C_1$–$C_{13}$), Cofre `BVLT1`/`FASTCDC_NC2` & `3-2-1-1-0` S3/Drive WORM, M12 Air-Gap, Torre SOC `Incident Graph`, Governance Hub Desktop (`SecKB` + Grafo `MITRE/D3FEND`, Verificador `T7`, `24` tools MCP sob `I6`, War-Room Mission Boards) e *Clean-Room DR* `Ed25519`. | Server `:59436` / `:59437`<br/>Desktop `:59438` / `:59439`<br/>mTLS `:59440` • Pull-Vault `0 Inbound` |
+| **5. Plano de Ciber-Resiliência Fail-Bounded, Cofre Imutável Pull-Only & Governance Hub** | **🏰 Bastion OS** | `v1.9.0` | Plataforma autônoma de defesa ativa (*Safety Kernel* $I_1$–$I_8$, 13 controles $C_1$–$C_{13}$), Cofre `BVLT1`/`FASTCDC_NC2` & `3-2-1-1-0` S3/Drive WORM, M12 Air-Gap & Datasets Opacos (`P0-5`), Torre SOC `Incident Graph` + Ecossistema (`UrBackup`/`PRTG`/`ESET`), Descoberta Passiva LAN + Postura Multi-Nó `Wazuh-DNA` (`W1–W3`/`SCA Ed25519`/`C5.4`), Governance Hub Desktop (`SecKB` + Grafo `MITRE/D3FEND`, Verificador `T7`, `24` tools MCP sob `I6`, War-Room Mission Boards) e *Clean-Room DR* `Ed25519`. | Server `:59436` / `:59437`<br/>Desktop `:59438` / `:59439`<br/>mTLS `:59440` • Pull-Vault `0 Inbound` |
 
 ---
 
@@ -54,7 +54,7 @@ flowchart TD
     end
 
     subgraph P5["🏰 PLANO 5 • CIBER-RESILIÊNCIA FAIL-BOUNDED, PULL-VAULT & GOVERNANCE HUB"]
-        BOS["🏰 Bastion OS v1.8.3<br/>Safety Kernel I1–I8 • Cofre BVLT1/S3 WORM & M12 Air-Gap<br/>Torre SOC Incident Graph • Governance Hub (SecKB + 24 MCP I6)<br/>Server :59436/:59437 • Desktop :59438/:59439 • mTLS :59440"]
+        BOS["🏰 Bastion OS v1.9.0<br/>Safety Kernel I1–I8 • Cofre BVLT1/S3 WORM & M12 Air-Gap/Opacos<br/>Torre SOC + UrBackup/PRTG/ESET + Discovery Passivo & Wazuh-DNA<br/>Governance Hub (SecKB + 24 MCP I6) • :59436/:59438 • mTLS :59440"]
     end
 
     subgraph EXT["📡 FONTES EXTERNAS, CLIs LOCAIS & INFRAESTRUTURA"]
@@ -222,11 +222,11 @@ A **VTI Research** é o braço oficial de pesquisa científica, formalização m
 ---
 
 ### 🏰 5. Bastion OS — *Autonomous Fail-Bounded Cyber Resilience, Pull-Only Immutable Vault, Torre SOC & Governance Hub*
-* **Repositório:** [`BastionOS`](https://github.com/ProjectOS-system/BastionOS) | **Versão:** `v1.8.3 (Torre SOC Incident Graph, Governance Hub Desktop + SecKB MITRE/D3FEND, 24 Tools MCP I6, M12 Air-Gap & Rescue v3.4)`
+* **Repositório:** [`BastionOS`](https://github.com/ProjectOS-system/BastionOS) | **Versão:** `v1.9.0 (Torre SOC 100% Completa: UrBackup/PRTG/ESET/M12.2, Descoberta Passiva LAN, Wazuh-DNA W1–W3 + SCA Ed25519 + Auditor C5.4, Governance Hub Desktop + SecKB MITRE/D3FEND, 24 Tools MCP I6 & Rescue v3.4)`
 * **Axioma Arquitetural:** *"Fail-closed para autoridade e integridade; fail-bounded para disponibilidade."*
 * **Propósito:** Plataforma executável de ciber-resiliência e governança *Evidence-to-Action* para estações de trabalho, servidores, containers e clusters hipervisores projetada sob rigor científico (implementando e expandindo [`VTI-RES-2026-04 v4.0`](https://doi.org/10.5281/zenodo.24688417), [`VTI-RES-2026-05 v2.0`](https://doi.org/10.5281/zenodo.24688422) e [`VTI-RES-2026-06 v2.0`](https://doi.org/10.5281/zenodo.24688424)) para neutralizar campanhas modernas de ransomware/extorsão multifásica (`MITRE ATT&CK T1490/T1562`, ataques `BYOVD`, abuso de RMM, exfiltração prévia e corrupção `[MS-VHDX]`) sem incorrer em auto-negação de serviço (*Self-DoS*).
 
-#### ✨ Principais Diferenciais e Funcionalidades (`v1.8.3`):
+#### ✨ Principais Diferenciais e Funcionalidades (`v1.9.0`):
 * **`Safety Kernel` Determinístico (8 Invariantes `I1–I8` & 13 Controles `C1–C13`):**
   * Máquina de estados conservadora (`NORMAL -> SUSPECT -> QUARANTINED -> RESTRICTED_RECOVERY`) com *Epoch Fencing* monotônico no recurso (`I1`), preservação de quórum sobre *membership* versionado (`I4`), **Quórum Criptográfico FIDO2 `2-de-3` de 3 custodiantes humanos distintos**, exclusão absoluta de LLMs da TCB (`I6` + `deny_unknown_fields`), **Relógio Monotônico em 2 Fases sobre `TPM 2.0`** (`CLOCK_DEGRADED` vs. `TIME_TAMPER_FREEZE`) e **Guardião Estrutural `[MS-VHDX]`** (`Castagnoli CRC-32C`, entropia de Shannon e linhagem `vmwp.exe`/`vmms.exe`).
 * **Cluster Multi-Cofre Imutável `3-2-1-1-0` — `BVLT1`, `FASTCDC_NC2` & `Kopia Epoch HTTP 206`:**
